@@ -1,6 +1,6 @@
 1. [Installation](https://github.com/rlacerda83/lumen-shipment-service/wiki/Installation)
 2. [Configuration](https://github.com/rlacerda83/lumen-shipment-service/wiki/Configuration)
-3. [Companies Management](https://github.com/rlacerda83/lumen-shipment-service/wiki/Companies Management)
+3. [Companies](https://github.com/rlacerda83/lumen-shipment-service/wiki/Companies Management)
 4. [Company Services](https://github.com/rlacerda83/lumen-shipment-service/wiki/Company Services Management)
 5. [Company Countries](https://github.com/rlacerda83/lumen-shipment-service/wiki/Company Countries Management)
 6. [Countries Management](https://github.com/rlacerda83/lumen-shipment-service/wiki/Countries Management)
