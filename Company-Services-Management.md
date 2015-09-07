@@ -18,4 +18,4 @@ POST             | api/carriers/idCarrier/services    | Create new service compa
 PUT              | api/carriers/idCarrier/services    | Update the requested service company based in the parameters tables
 
 
-[← Configuration](https://github.com/rlacerda83/lumen-shipment-service/wiki/Companies Management) | [Company Countries Management →](https://github.com/rlacerda83/lumen-shipment-service/wiki/Company Countries Management)
+[← Companies Management](https://github.com/rlacerda83/lumen-shipment-service/wiki/Companies Management) | [Company Countries Management →](https://github.com/rlacerda83/lumen-shipment-service/wiki/Company Countries Management)
