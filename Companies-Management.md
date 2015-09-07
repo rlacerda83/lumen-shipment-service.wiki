@@ -28,13 +28,13 @@ The base path for freight calculation file is in **\App\Services\Shipment\Shippe
 
 ### API Methods
 
-Request Type   | URL               | Description   
-:--------------|:------------------|:--------------------------- 
-GET            | api/carriers      | Returns all companies
-GET            | api/carriers/id   | Returns the requested company
-DELETE         | api/carriers/id   | Deletes the company
-POST           | api/carriers      | Create new company based in the parameters tables
-PUT            | api/carriers/id   | Update the requested company based in the parameters tables
+Request Type     | URL               | Description   
+:----------------|:------------------|:--------------------------- 
+GET              | api/carriers      | Returns all companies
+GET              | api/carriers/id   | Returns the requested company
+DELETE           | api/carriers/id   | Deletes the company
+POST             | api/carriers      | Create new company based in the parameters tables
+PUT              | api/carriers/id   | Update the requested company based in the parameters tables
 
 
 [← Configuration](https://github.com/rlacerda83/lumen-shipment-service/wiki/Configuration) | [Company Services Management →](https://github.com/rlacerda83/lumen-shipment-service/wiki/Company Services Management)
