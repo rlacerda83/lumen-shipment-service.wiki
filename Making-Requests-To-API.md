@@ -37,4 +37,4 @@ $response = curl_exec ($ch);
 curl_close ($ch);
 ```
 
-[← Calculate Shipping](https://github.com/rlacerda83/lumen-shipment-service/wiki/Calculate Shipping)
+[← Calculating Shipping](https://github.com/rlacerda83/lumen-shipment-service/wiki/Calculating Shipping)
