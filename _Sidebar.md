@@ -5,4 +5,4 @@
 5. [Companies Countries](https://github.com/rlacerda83/lumen-shipment-service/wiki/Companies-Countries)
 6. [Countries Management](https://github.com/rlacerda83/lumen-shipment-service/wiki/Countries)
 7. [Calculate Shipping](https://github.com/rlacerda83/lumen-shipment-service/wiki/Calculate Shipping)
-7. [Making Requests To API](https://github.com/rlacerda83/lumen-shipment-service/wiki/Making-Requests-To-API)
+8. [Making Requests To API](https://github.com/rlacerda83/lumen-shipment-service/wiki/Making-Requests-To-API)
