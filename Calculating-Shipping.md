@@ -26,4 +26,4 @@ Request Type | URL             | Description
 GET          | carriers/rates  | Return shipping rates for all companies served by the recipient country.
 
 
-[← Configuration](https://github.com/rlacerda83/lumen-shipment-service/wiki/Installation) | [Making Requests To API →](https://github.com/rlacerda83/lumen-shipment-service/wiki/Making Requests To API)
+[← Countries Management](https://github.com/rlacerda83/lumen-shipment-service/wiki/Countries-Management) | [Making Requests To API →](https://github.com/rlacerda83/lumen-shipment-service/wiki/Making Requests To API)
