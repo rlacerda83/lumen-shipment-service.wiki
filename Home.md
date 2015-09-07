@@ -8,5 +8,5 @@ For now only available freight calculation for the post of Brazil.
 4. [Company Services Management](https://github.com/rlacerda83/lumen-shipment-service/wiki/Company Services Management)
 5. [Company Countries Management](https://github.com/rlacerda83/lumen-shipment-service/wiki/Company Countries Management)
 6. [Countries Management](https://github.com/rlacerda83/lumen-shipment-service/wiki/Countries Management)
-7. [Calculating Shipping](https://github.com/rlacerda83/lumen-shipment-service/wiki/Calculate Shipping)
+7. [Calculating Shipping](https://github.com/rlacerda83/lumen-shipment-service/wiki/Calculating Shipping)
 8. [Making Requests To API](https://github.com/rlacerda83/lumen-shipment-service/wiki/Making-Requests-To-API)
