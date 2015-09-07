@@ -14,8 +14,8 @@ from_address   | no       | string | Sender's adrress
 from_city      | no       | string | Sender's city
 from_state     | no       | string | Sender's state
 from_country   | no       | string | Sender's country code
-parcel_weight  | no       | float  | Parcel weight
-parcel_height  | no       | float  | Parcel height
+parcel_weight  | yes      | float  | Parcel weight
+parcel_height  | yes      | float  | Parcel height
 parcel_length  | yes      | float  | Parcel length
 parcel_width   | yes      | float  | Parcel width
 
